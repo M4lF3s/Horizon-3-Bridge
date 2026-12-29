@@ -9,7 +9,7 @@ An Arduino sketch that connects a JBL Horizon 3 to Home Assistant over Bluetooth
 1. In Arduino IDE, install **ESP32 by Espressif** from Boards Manager and **NimBLE-Arduino 2.x** and **PubSubClient 2.8** from Library Manager. Use an ESP32 board with BLE and an app partition with room for a ~1.18 MB sketch. Built with **ESP32 Dev Module**, Arduino-ESP32 **3.3.10**, and NimBLE-Arduino **2.6.1**.
 2. Copy [`secrets.example.h`](secrets.example.h) to `secrets.h` in the same folder. Set your Wi-Fi and MQTT broker details. `MQTT_HOST` is the broker’s LAN hostname or IP, not the Home Assistant URL. Keep `BRIDGE_ID` as `bedside` or choose a unique ID for your bridge.
 3. Open [`Horizon3Bridge.ino`](Horizon3Bridge.ino), select your board and port, and upload. Open Serial Monitor at **115200 baud** and wait for `MQTT online`.
-4. In Home Assistant, set up the built-in **MQTT** integration with the same broker. Install the companion [`jbl_horizon3` integration](). Go to **Settings → Devices & services → Add integration → JBL Horizon 3** and enter your `BRIDGE_ID`.
+4. In Home Assistant, set up the built-in **MQTT** integration with the same broker. Install the companion [`jbl_horizon3` integration](https://github.com/M4lF3s/Horizon-3-Home-Assistant). Go to **Settings → Devices & services → Add integration → JBL Horizon 3** and enter your `BRIDGE_ID`.
 
 ## Troubleshooting
 
